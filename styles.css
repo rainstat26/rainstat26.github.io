@@ -285,6 +285,22 @@ main h3 + p {
   box-shadow: 0 0 0 4px #0078ae33;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  .education-list .education-current::before {
+    animation: education-pulse 2.8s ease-out infinite;
+  }
+}
+
+@keyframes education-pulse {
+  0% {
+    box-shadow: 0 0 0 4px #0078ae33, 0 0 0 4px #0078ae40;
+  }
+
+  75%, 100% {
+    box-shadow: 0 0 0 4px #0078ae33, 0 0 0 11px #0078ae00;
+  }
+}
+
 .education-meta {
   display: flex;
   flex-wrap: wrap;
